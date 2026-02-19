@@ -1,0 +1,173 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		B527EC4B2F47B35C001E4FC6 /* MortonCodeMetal.metallib */ = {isa = PBXFileReference; explicitFileType = "archive.metal-library"; includeInIndex = 0; path = MortonCodeMetal.metallib; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B527EC4D2F47B35C001E4FC6 /* MortonCodeMetal */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MortonCodeMetal;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXGroup section */
+		B527EC442F47B35C001E4FC6 = {
+			isa = PBXGroup;
+			children = (
+				B527EC4D2F47B35C001E4FC6 /* MortonCodeMetal */,
+				B527EC4C2F47B35C001E4FC6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B527EC4C2F47B35C001E4FC6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B527EC4B2F47B35C001E4FC6 /* MortonCodeMetal.metallib */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B527EC4A2F47B35C001E4FC6 /* MortonCodeMetal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B527EC522F47B35C001E4FC6 /* Build configuration list for PBXNativeTarget "MortonCodeMetal" */;
+			buildPhases = (
+				B527EC492F47B35C001E4FC6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B527EC4D2F47B35C001E4FC6 /* MortonCodeMetal */,
+			);
+			name = MortonCodeMetal;
+			packageProductDependencies = (
+			);
+			productName = MortonCodeMetal;
+			productReference = B527EC4B2F47B35C001E4FC6 /* MortonCodeMetal.metallib */;
+			productType = "com.apple.product-type.metal-library";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B527EC452F47B35C001E4FC6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					B527EC4A2F47B35C001E4FC6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = B527EC482F47B35C001E4FC6 /* Build configuration list for PBXProject "MortonCodeMetal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B527EC442F47B35C001E4FC6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B527EC4C2F47B35C001E4FC6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B527EC4A2F47B35C001E4FC6 /* MortonCodeMetal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B527EC492F47B35C001E4FC6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B527EC502F47B35C001E4FC6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEVELOPMENT_TEAM = DQ798R3W49;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B527EC512F47B35C001E4FC6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEVELOPMENT_TEAM = DQ798R3W49;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B527EC532F47B35C001E4FC6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DQ798R3W49;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VERSIONING_SYSTEM = "";
+			};
+			name = Debug;
+		};
+		B527EC542F47B35C001E4FC6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DQ798R3W49;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VERSIONING_SYSTEM = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B527EC482F47B35C001E4FC6 /* Build configuration list for PBXProject "MortonCodeMetal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B527EC502F47B35C001E4FC6 /* Debug */,
+				B527EC512F47B35C001E4FC6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B527EC522F47B35C001E4FC6 /* Build configuration list for PBXNativeTarget "MortonCodeMetal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B527EC532F47B35C001E4FC6 /* Debug */,
+				B527EC542F47B35C001E4FC6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B527EC452F47B35C001E4FC6 /* Project object */;
+}
