@@ -7,13 +7,32 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+		B527EC552F47B35C001E4FC6 /* .gitignore */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		B527EC562F47B35C001E4FC6 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		B527EC572F47B35C001E4FC6 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		B527EC5A2F47B35C001E4FC6 /* Documentation.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Documentation.md; sourceTree = "<group>"; };
 		B527EC4B2F47B35C001E4FC6 /* MortonCodeMetal.metallib */ = {isa = PBXFileReference; explicitFileType = "archive.metal-library"; includeInIndex = 0; path = MortonCodeMetal.metallib; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		B527EC5B2F47B35C001E4FC6 /* Documentation */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Documentation;
+			sourceTree = "<group>";
+		};
+		B527EC582F47B35C001E4FC6 /* Benchmarks */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Benchmarks;
+			sourceTree = "<group>";
+		};
 		B527EC4D2F47B35C001E4FC6 /* MortonCodeMetal */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MortonCodeMetal;
+			sourceTree = "<group>";
+		};
+		B527EC592F47B35C001E4FC6 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -22,7 +41,14 @@
 		B527EC442F47B35C001E4FC6 = {
 			isa = PBXGroup;
 			children = (
+				B527EC552F47B35C001E4FC6 /* .gitignore */,
+				B527EC562F47B35C001E4FC6 /* Package.swift */,
+				B527EC572F47B35C001E4FC6 /* README.md */,
+				B527EC5A2F47B35C001E4FC6 /* Documentation.md */,
+				B527EC5B2F47B35C001E4FC6 /* Documentation */,
 				B527EC4D2F47B35C001E4FC6 /* MortonCodeMetal */,
+				B527EC582F47B35C001E4FC6 /* Benchmarks */,
+				B527EC592F47B35C001E4FC6 /* Tests */,
 				B527EC4C2F47B35C001E4FC6 /* Products */,
 			);
 			sourceTree = "<group>";

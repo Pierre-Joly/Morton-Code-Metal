@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">MortonCodeMetal 3D Benchmark</title>
+  <desc id="desc">Log-log chart: x is element count, y is median time in milliseconds. Curves compare CPU reference and GPU Metal implementation.</desc>
+
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111827; }
+    .subtitle { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #4b5563; }
+    .axis-label { font: 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #374151; }
+    .grid { stroke: #e5e7eb; stroke-width: 1; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; }
+    .cpu { stroke: #f97316; fill: #f97316; }
+    .gpu { stroke: #0ea5e9; fill: #0ea5e9; }
+    .curve { fill: none; stroke-width: 2.5; }
+    .legend { font: 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #374151; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1000" height="560" />
+
+  <text class="title" x="24" y="38">MortonCodeMetal Benchmark 3D</text>
+  <text class="subtitle" x="24" y="60">Device: Apple M2 · log-log scale (x: elements, y: median time ms)</text>
+
+  <rect x="24" y="70" width="12" height="12" rx="2" fill="#f97316" />
+  <text class="legend" x="42" y="80">CPU (Swift reference)</text>
+  <rect x="220" y="70" width="12" height="12" rx="2" fill="#0ea5e9" />
+  <text class="legend" x="238" y="80">GPU (Metal kernels)</text>
+
+  <line class="grid" x1="92.000" y1="84.000" x2="92.000" y2="496.000" />
+<line class="grid" x1="207.125" y1="84.000" x2="207.125" y2="496.000" />
+<line class="grid" x1="589.563" y1="84.000" x2="589.563" y2="496.000" />
+<line class="grid" x1="972.000" y1="84.000" x2="972.000" y2="496.000" />
+  <line class="grid" x1="92.000" y1="496.000" x2="972.000" y2="496.000" />
+<line class="grid" x1="92.000" y1="419.560" x2="972.000" y2="419.560" />
+<line class="grid" x1="92.000" y1="313.942" x2="972.000" y2="313.942" />
+<line class="grid" x1="92.000" y1="208.323" x2="972.000" y2="208.323" />
+<line class="grid" x1="92.000" y1="102.704" x2="972.000" y2="102.704" />
+<line class="grid" x1="92.000" y1="84.000" x2="972.000" y2="84.000" />
+
+  <line class="axis" x1="92.000" y1="496.000" x2="972.000" y2="496.000" />
+  <line class="axis" x1="92.000" y1="84.000" x2="92.000" y2="496.000" />
+
+  <text class="axis-label" x="92.000" y="516.000" text-anchor="middle">5k</text>
+<text class="axis-label" x="207.125" y="516.000" text-anchor="middle">10k</text>
+<text class="axis-label" x="589.563" y="516.000" text-anchor="middle">100k</text>
+<text class="axis-label" x="972.000" y="516.000" text-anchor="middle">1M</text>
+  <text class="axis-label" x="82.000" y="500.000" text-anchor="end">0.189</text>
+<text class="axis-label" x="82.000" y="423.560" text-anchor="end">1.00</text>
+<text class="axis-label" x="82.000" y="317.942" text-anchor="end">10.0</text>
+<text class="axis-label" x="82.000" y="212.323" text-anchor="end">100</text>
+<text class="axis-label" x="82.000" y="106.704" text-anchor="end">1000</text>
+<text class="axis-label" x="82.000" y="88.000" text-anchor="end">1503</text>
+
+  <text class="axis-label" x="532.000" y="546.000" text-anchor="middle">Number of elements (N)</text>
+  <text class="axis-label" x="18" y="290.000" transform="rotate(-90 18 290.000)" text-anchor="middle">Median time (ms)</text>
+
+  <path class="curve cpu" d="M 92.000 326.558 L 207.125 295.290 L 389.594 244.905 L 589.563 189.540 L 772.032 138.829 L 972.000 84.000" />
+  <path class="curve gpu" d="M 92.000 495.437 L 207.125 496.000 L 389.594 490.139 L 589.563 480.332 L 772.032 463.121 L 972.000 424.657" />
+
+  <circle class="cpu" cx="92.000" cy="326.558" r="3.8" />
+<circle class="cpu" cx="207.125" cy="295.290" r="3.8" />
+<circle class="cpu" cx="389.594" cy="244.905" r="3.8" />
+<circle class="cpu" cx="589.563" cy="189.540" r="3.8" />
+<circle class="cpu" cx="772.032" cy="138.829" r="3.8" />
+<circle class="cpu" cx="972.000" cy="84.000" r="3.8" />
+  <circle class="gpu" cx="92.000" cy="495.437" r="3.8" />
+<circle class="gpu" cx="207.125" cy="496.000" r="3.8" />
+<circle class="gpu" cx="389.594" cy="490.139" r="3.8" />
+<circle class="gpu" cx="589.563" cy="480.332" r="3.8" />
+<circle class="gpu" cx="772.032" cy="463.121" r="3.8" />
+<circle class="gpu" cx="972.000" cy="424.657" r="3.8" />
+</svg>
